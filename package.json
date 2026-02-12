@@ -12,6 +12,7 @@
     "start:legacy": "node dist/index.js",
     "start:mcp": "node dist/mcp-server.js",
     "lint": "eslint src --ext .ts",
+    "setup": "tsx setup.ts",
     "config-wizard": "tsx src/cli/config-wizard.ts",
     "test:notification": "tsx src/cli/test-notification.ts",
     "test:architecture": "tsx test-architecture.ts"
