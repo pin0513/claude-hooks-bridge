@@ -1,20 +1,28 @@
 {
-  "name": "claude-slack-bridge",
-  "version": "1.0.0",
-  "description": "Slack Bot bridge for Claude Code Agent with human callback support",
+  "name": "claude-bridge",
+  "version": "2.0.0",
+  "description": "Universal notification bridge for Claude Code Agent with multi-channel support",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
+    "dev": "tsx watch src/index-new.ts",
+    "dev:legacy": "tsx watch src/index.ts",
     "build": "tsc",
-    "start": "node dist/index.js",
-    "lint": "eslint src --ext .ts"
+    "start": "node dist/index-new.js",
+    "start:legacy": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "config-wizard": "tsx src/cli/config-wizard.ts",
+    "test:notification": "tsx src/cli/test-notification.ts"
   },
   "keywords": [
     "claude",
     "slack",
-    "bot",
+    "line",
+    "discord",
+    "teams",
+    "bridge",
     "mcp",
-    "agent"
+    "agent",
+    "notification"
   ],
   "author": "Paul Huang",
   "license": "MIT",
