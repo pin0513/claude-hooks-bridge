@@ -1,10 +1,10 @@
-# Claude Slack Bridge - 專案狀態
+# Claude Hooks Bridge - 專案狀態
 
 ## 專案概述
 
-Slack Bot bridge for Claude Code Agent with human callback support.
+Universal notification bridge for Claude Code Agent with multi-channel support.
 
-**專案位置**: `/Users/paul_huang/DEV/projects/claude-slack-bridge`
+**專案位置**: `/Users/paul_huang/DEV/projects/claude-hooks-bridge`
 
 ---
 

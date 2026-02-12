@@ -1,8 +1,8 @@
-# Claude Bridge - 架構設計
+# Claude Hooks Bridge - 架構設計
 
 ## 概述
 
-Claude Bridge 是一個**通用的通知橋接系統**，讓 Claude Code Agent 可以透過多種管道（Slack、LINE、Discord、Teams 等）請求人類決策並接收回應。
+Claude Hooks Bridge 是一個**通用的通知橋接系統**，讓 Claude Code Agent 可以透過多種管道（Slack、LINE、Discord、Teams 等）請求人類決策並接收回應。
 
 設計靈感來自 OpenClaw 的多通道架構。
 
@@ -18,7 +18,7 @@ Claude Bridge 是一個**通用的通知橋接系統**，讓 Claude Code Agent �
                          │ stdio (MCP Protocol)
                          ↓
 ┌─────────────────────────────────────────────────────────────┐
-│              MCP Server (claude-bridge-core)                 │
+│              MCP Server (claude-hooks-bridge-core)           │
 │                                                             │
 │  Tools:                                                     │
 │  - request_human_decision(question, options, context)       │
@@ -209,7 +209,7 @@ Step 4: 完成（不等待回應）
 ## 目錄結構
 
 ```
-claude-bridge/
+claude-hooks-bridge/
 ├── src/
 │   ├── channels/                # Channel 層
 │   │   ├── types.ts             # IChannel 介面定義
@@ -330,7 +330,7 @@ MY_CHANNEL_API_KEY=xxx
 
 ## 與 OpenClaw 的比較
 
-| 面向 | Claude Bridge | OpenClaw |
+| 面向 | Claude Hooks Bridge | OpenClaw |
 |------|---------------|----------|
 | **目的** | Claude Agent 通知橋接 | AI Agent 工具呼叫 |
 | **方向** | 雙向（請求 + 回應） | 單向（工具呼叫） |

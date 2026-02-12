@@ -67,7 +67,7 @@ export class ChannelManager {
     console.log("[ChannelManager] Initializing channels...");
 
     const enabledChannels = Object.entries(this.config.channels)
-      .filter(([, cfg]) => cfg.enabled)
+      .filter(([, cfg]) => cfg && cfg.enabled)
       .sort((a, b) => (a[1].priority || 999) - (b[1].priority || 999));
 
     for (const [name, channelConfig] of enabledChannels) {

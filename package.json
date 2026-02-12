@@ -1,17 +1,20 @@
 {
-  "name": "claude-bridge",
+  "name": "claude-hooks-bridge",
   "version": "2.0.0",
   "description": "Universal notification bridge for Claude Code Agent with multi-channel support",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/index-new.ts",
     "dev:legacy": "tsx watch src/index.ts",
+    "dev:mcp": "tsx watch src/mcp-server.ts",
     "build": "tsc",
     "start": "node dist/index-new.js",
     "start:legacy": "node dist/index.js",
+    "start:mcp": "node dist/mcp-server.js",
     "lint": "eslint src --ext .ts",
     "config-wizard": "tsx src/cli/config-wizard.ts",
-    "test:notification": "tsx src/cli/test-notification.ts"
+    "test:notification": "tsx src/cli/test-notification.ts",
+    "test:architecture": "tsx test-architecture.ts"
   },
   "keywords": [
     "claude",
@@ -27,6 +30,7 @@
   "author": "Paul Huang",
   "license": "MIT",
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "@slack/bolt": "^4.6.0",
     "better-sqlite3": "^11.9.1",
     "dotenv": "^16.4.7",

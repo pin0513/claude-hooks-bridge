@@ -1,6 +1,6 @@
-# Claude Slack Bridge
+# Claude Hooks Bridge
 
-Slack Bot bridge for Claude Code Agent with human callback support.
+Universal notification bridge for Claude Code Agent with multi-channel support.
 
 ## 功能特色
 
@@ -85,7 +85,7 @@ Slack Bot bridge for Claude Code Agent with human callback support.
 ### 3. 安裝依賴
 
 ```bash
-cd /Users/paul_huang/DEV/projects/claude-slack-bridge
+cd /Users/paul_huang/DEV/projects/claude-hooks-bridge
 pnpm install
 ```
 
@@ -119,7 +119,7 @@ pnpm dev
 ```
 🚀 Claude Slack Bridge starting...
 
-📦 Database: /Users/paul_huang/DEV/projects/claude-slack-bridge/data/sessions.db
+📦 Database: /Users/paul_huang/DEV/projects/claude-hooks-bridge/data/sessions.db
 ⚡️ Slack Bot is running (Socket Mode)
 
 ✅ Claude Slack Bridge is ready!
@@ -163,7 +163,7 @@ pnpm dev
 ## 專案結構
 
 ```
-claude-slack-bridge/
+claude-hooks-bridge/
 ├── src/
 │   ├── index.ts           # 主程式進入點
 │   ├── slack/

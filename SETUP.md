@@ -67,7 +67,7 @@ https://api.slack.com/apps
 ### 9. 設定環境變數
 
 ```bash
-cd /Users/paul_huang/DEV/projects/claude-slack-bridge
+cd /Users/paul_huang/DEV/projects/claude-hooks-bridge
 cp .env.example .env
 ```
 
@@ -90,7 +90,7 @@ pnpm dev
 ```
 🚀 Claude Slack Bridge starting...
 
-📦 Database: /Users/paul_huang/DEV/projects/claude-slack-bridge/data/sessions.db
+📦 Database: /Users/paul_huang/DEV/projects/claude-hooks-bridge/data/sessions.db
 ⚡️ Slack Bot is running (Socket Mode)
 
 ✅ Claude Slack Bridge is ready!
