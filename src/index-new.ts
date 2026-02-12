@@ -5,6 +5,7 @@
 
 import "dotenv/config";
 import { ChannelRegistry, ChannelManager } from "./channels/manager.js";
+import { createMockChannel } from "./channels/mock/index.js";
 import { createSlackChannel } from "./channels/slack/index.js";
 import { loadConfig, validateConfig } from "./config/loader.js";
 import { Store } from "./db/store.js";
@@ -33,6 +34,7 @@ async function main() {
 
   // 3. 建立 Channel Registry 並註冊所有可用的 Channels
   const registry = new ChannelRegistry();
+  registry.register("mock", createMockChannel); // 測試用
   registry.register("slack", createSlackChannel);
   // 未來可以加入更多 channels:
   // registry.register("line", createLineChannel);

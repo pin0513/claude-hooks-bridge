@@ -27,6 +27,20 @@ function loadSlackFromEnv(): Config["channels"]["slack"] {
 }
 
 /**
+ * 從環境變數載入 Mock 配置
+ */
+function loadMockFromEnv(): any {
+  const enabled = process.env.MOCK_ENABLED === "true";
+  if (!enabled) return undefined;
+
+  return {
+    enabled: true,
+    priority: parseInt(process.env.MOCK_PRIORITY || "1", 10),
+    config: {},
+  };
+}
+
+/**
  * 從環境變數載入 Line 配置
  */
 function loadLineFromEnv(): Config["channels"]["line"] {
@@ -50,10 +64,11 @@ function loadLineFromEnv(): Config["channels"]["line"] {
 export function loadConfigFromEnv(): Config {
   return {
     channels: {
+      mock: loadMockFromEnv(),
       slack: loadSlackFromEnv(),
       line: loadLineFromEnv(),
       // 其他 channels 可以類似方式加入
-    },
+    } as any,
     mcp: {
       port: parseInt(process.env.MCP_BRIDGE_PORT || "3847", 10),
       token: process.env.MCP_BRIDGE_TOKEN || "",
